@@ -3,3 +3,6 @@ WATT (Web Application Testing Tool) is a desktop application whose first goal is
 
 ## Download
 [Alpha Release](/kirbycope/watt-javafx/raw/master/release/WATT.jar) - Download the file and double-click to run (requires Java).
+
+## Interface
+![Newly Opened App State Scrrenshot](https://github.com/kirbycope/watt-javafx/blob/master/release/wiki/images/watt-001.png)
