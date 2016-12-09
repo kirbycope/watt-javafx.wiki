@@ -6,3 +6,18 @@ WATT (Web Application Testing Tool) is a desktop application whose first goal is
 
 ## Interface
 ![Newly Opened App State Scrrenshot](https://github.com/kirbycope/watt-javafx/blob/master/release/wiki/images/watt-001.png)
+* 🗋 - New Test Case
+* 🖫 - Save Test Case
+* 🗀 - Open Test Case
+
+* 🌐 - Open Browser Window
+
+* ⏵ - Play Test Case
+* ⏹ - Stop Test Case
+* ⏺ - Record Actions
+* 🖉 - Highlight Elements
+* ❌ - Clear Test Results
+
+* ☑ - Execute All Test Steps
+* ➕ - Expand All Test Steps
+* ❌ - Delete All Test Steps
