@@ -19,7 +19,7 @@ When the app is first launched it will be in its "default" state. This minimalis
 * ⏵ - Play Test Case
 * ⏹ - Stop Test Case
 * ⏺ - Record Actions
-* 🖉 - Highlight Elements
+* 🖊 - Highlight Elements
 * ❌ - Clear Test Results
 
 ### Test Step Settings
