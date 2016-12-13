@@ -41,9 +41,9 @@ When the app is first launched it will be in its "default" state. This minimalis
 * ➕ - Expand All Test Steps
 * ❌ - Delete All Test Steps
 
+### Browser Window
 Clicking the 🌐 (browser) button will open the Browser Window. This view will allow you to see test runs execute or aide in recording new steps. The ⏺ (record) button will add a Test Step for any action performed while recording. The 🖊 (highlight) button will highlight the currently hovered element in the browser window while active.
 
-### Browser Window
 ![WATT Extended View](https://github.com/kirbycope/watt-javafx/raw/master/release/wiki/images/watt-browser-window.png)
 
 **Browser Controls**
