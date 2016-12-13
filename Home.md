@@ -16,6 +16,7 @@ When the app is first launched it will be in its "default" state. This minimalis
 ![Newly Opened App State Scrrenshot](https://raw.githubusercontent.com/kirbycope/watt-javafx/master/release/wiki/images/watt-main-window.png)
 
 **App Toolbar**
+
 ![App Toolbar](https://raw.githubusercontent.com/kirbycope/watt-javafx/master/release/wiki/images/watt-app-toolbar.png)
 * 🗋 - New Test Case
 * 🖫 - Save Test Case
@@ -24,6 +25,7 @@ When the app is first launched it will be in its "default" state. This minimalis
 * 🌐 - Open Browser Window
 
 **Test Step Header**
+
 ![Test Step Header](https://raw.githubusercontent.com/kirbycope/watt-javafx/master/release/wiki/images/watt-test-step-header.png)
 * ⏵ - Play Test Case
 * ⏹ - Stop Test Case
@@ -32,6 +34,7 @@ When the app is first launched it will be in its "default" state. This minimalis
 * ❌ - Clear Test Results
 
 **Test Step Settings**
+
 ![Test Step Settings](https://raw.githubusercontent.com/kirbycope/watt-javafx/master/release/wiki/images/watt-test-step-settings.png)
 * ☑ - Execute All Test Steps
 * Base URL - The Base URL for All Test Steps
@@ -44,6 +47,8 @@ Clicking the 🌐 (browser) button will open the Browser Window. This view will 
 ![WATT Extended View](https://github.com/kirbycope/watt-javafx/raw/master/release/wiki/images/watt-browser-window.png)
 
 **Browser Controls**
+
+![Browser Controls](https://raw.githubusercontent.com/kirbycope/watt-javafx/master/release/wiki/images/watt-browser-controls.png)
 * ← - Go back in Browser history
 * → - Go forward in Browser history
 * ↻ - Reload current page
