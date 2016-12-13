@@ -1,6 +1,11 @@
 ## Background
 WATT (Web Application Testing Tool) is a desktop application whose first goal is to mimic the functionality and create files compatible with Selenium IDE.
 
+### Additional Features
+* Execute/Skip Step
+* Continue on Failure
+* Duplicate Step
+
 ## Download
 [Alpha Release](/kirbycope/watt-javafx/raw/master/release/WATT.jar) - Download the file and double-click to run (requires Java).
 
