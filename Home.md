@@ -13,9 +13,10 @@ WATT (Web Application Testing Tool) is a desktop application whose first goal is
 When the app is first launched it will be in its "default" state. This minimalistic design allows you to open the App, open a Test Case, edit, and run that Test Case with no overhead.
 
 ### Main Window
-![Newly Opened App State Scrrenshot](https://github.com/kirbycope/watt-javafx/blob/master/release/wiki/images/watt-001.png)
+![Newly Opened App State Scrrenshot](https://raw.githubusercontent.com/kirbycope/watt-javafx/master/release/wiki/images/watt-main-window.png)
 
 **App Toolbar**
+![App Toolbar](https://raw.githubusercontent.com/kirbycope/watt-javafx/master/release/wiki/images/watt-app-toolbar.png)
 * 🗋 - New Test Case
 * 🖫 - Save Test Case
 * 🗀 - Open Test Case
@@ -23,6 +24,7 @@ When the app is first launched it will be in its "default" state. This minimalis
 * 🌐 - Open Browser Window
 
 **Test Step Header**
+![Test Step Header](https://raw.githubusercontent.com/kirbycope/watt-javafx/master/release/wiki/images/watt-test-step-header.png)
 * ⏵ - Play Test Case
 * ⏹ - Stop Test Case
 * ⏺ - Record Actions
@@ -30,6 +32,7 @@ When the app is first launched it will be in its "default" state. This minimalis
 * ❌ - Clear Test Results
 
 **Test Step Settings**
+![Test Step Settings](https://raw.githubusercontent.com/kirbycope/watt-javafx/master/release/wiki/images/watt-test-step-settings.png)
 * ☑ - Execute All Test Steps
 * Base URL - The Base URL for All Test Steps
 * ➕ - Expand All Test Steps
@@ -38,7 +41,7 @@ When the app is first launched it will be in its "default" state. This minimalis
 Clicking the 🌐 (browser) button will open the Browser Window. This view will allow you to see test runs execute or aide in recording new steps. The ⏺ (record) button will add a Test Step for any action performed while recording. The 🖊 (highlight) button will highlight the currently hovered element in the browser window while active.
 
 ### Browser Window
-![WATT Extended View](https://github.com/kirbycope/watt-javafx/raw/master/release/wiki/images/watt-002.png)
+![WATT Extended View](https://github.com/kirbycope/watt-javafx/raw/master/release/wiki/images/watt-browser-window.png)
 
 **Browser Controls**
 * ← - Go back in Browser history
