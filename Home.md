@@ -44,3 +44,9 @@ Clicking the 🌐 (browser) button will open the Browser Window. This view will 
 * ↻ - Reload current page
 * URL - The URL of the current page (Enter a new value and then press Enter to change)
 * ☰ - Menu
+
+## Run a Test
+A sample test case is provided, [here](https://raw.githubusercontent.com/kirbycope/watt-javafx/master/tests/test-case-001.html). Save the test case to your machine and then open (🗀) it. Press play (⏵). Optionally, you can open the browser window (🌐) and watch the test run in real time.
+
+## Test Result
+A Test Step that is highlighted in green has passed. A step in yellow was skipped. And a step in red failed. In addition to the results being displayed UI, a log is saved to your root drive in a folder called "WATT". In Windows this would likely be _C:\Watt\filename.txt_.
