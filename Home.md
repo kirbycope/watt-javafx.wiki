@@ -36,15 +36,28 @@ When the app is first launched it will be in its "default" state. This minimalis
 **Test Step Settings**
 
 ![Test Step Settings](https://raw.githubusercontent.com/kirbycope/watt-javafx/master/release/wiki/images/watt-test-step-settings.png)
-* ☑ - Execute All Test Steps
+* ☑/☐ - Execute/Skip All Test Steps
 * Base URL - The Base URL for All Test Steps
-* ➕ - Expand All Test Steps
+* ➕/➖ - Expand/Collapse All Test Steps
 * ❌ - Delete All Test Steps
+
+**Test Step**
+
+![Test Step](https://raw.githubusercontent.com/kirbycope/watt-javafx/master/release/wiki/images/watt-test-step.png)
+* ☑/☐ - Execute/Skip This Test Step
+* Description - A description of the test case (optional)
+* ➕/➖ - Expand/Collapse This Test Step
+* ❌ - Delete This Test Step
+* Command - The Selenium command to execute (see the Selenium [Command Reference](http://release.seleniumhq.org/selenium-core/1.0.1/reference.html))
+* Target - The target for the command
+* Value - The value for the command or target
+* ☐/☑ - Don't/Do Continue on Failure
+* Duplicate Step - Adds a copy of the Test Step
 
 ### Browser Window
 Clicking the 🌐 (browser) button will open the Browser Window. This view will allow you to see test runs execute or aide in recording new steps. The ⏺ (record) button will add a Test Step for any action performed while recording. The 🖊 (highlight) button will highlight the currently hovered element in the browser window while active.
 
-![WATT Extended View](https://github.com/kirbycope/watt-javafx/raw/master/release/wiki/images/watt-browser-window.png)
+![WATT Extended View](https://raw.githubusercontent.com/kirbycope/watt-javafx/raw/master/release/wiki/images/watt-browser-window.png)
 
 **Browser Controls**
 
