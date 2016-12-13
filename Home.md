@@ -13,6 +13,7 @@ When the app is first launched it will be in its "default" state. This minimalis
 * 🗋 - New Test Case
 * 🖫 - Save Test Case
 * 🗀 - Open Test Case
+* 📌 - Toggle "Always on Top"
 * 🌐 - Open Browser Window
 
 ### Test Step Header
