@@ -27,3 +27,12 @@ When the app is first launched it will be in its "default" state. This minimalis
 * Base URL - The Base URL for All Test Steps
 * ➕ - Expand All Test Steps
 * ❌ - Delete All Test Steps
+
+![WATT Extended View](https://github.com/kirbycope/watt-javafx/raw/master/release/wiki/images/watt-002.png)
+
+### Browser Controls
+* ← - Go back in Browser history
+* → - Go forward in Browser history
+* ↻ - Reload current page
+* URL - The URL of the current page (Enter a new value and then press Enter to change)
+* ☰ - Menu
