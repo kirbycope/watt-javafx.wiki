@@ -73,3 +73,5 @@ A sample test case is provided, [here](https://raw.githubusercontent.com/kirbyco
 
 ## Test Result
 A Test Step that is highlighted in green has passed. A step in yellow was skipped. And a step in red failed. In addition to the results being displayed UI, a log is saved to your root drive in a folder called "WATT". In Windows this would likely be _C:\Watt\filename.txt_.
+
+![Test Results](https://raw.githubusercontent.com/kirbycope/watt-javafx/master/release/wiki/images/watt-test-results.png)
