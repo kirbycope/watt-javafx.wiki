@@ -12,23 +12,24 @@ WATT (Web Application Testing Tool) is a desktop application whose first goal is
 ## Interface
 When the app is first launched it will be in its "default" state. This minimalistic design allows you to open the App, open a Test Case, edit, and run that Test Case with no overhead.
 
+### Main Window
 ![Newly Opened App State Scrrenshot](https://github.com/kirbycope/watt-javafx/blob/master/release/wiki/images/watt-001.png)
 
-### App Toolbar
+**App Toolbar**
 * 🗋 - New Test Case
 * 🖫 - Save Test Case
 * 🗀 - Open Test Case
 * 📌 - Toggle "Always on Top"
 * 🌐 - Open Browser Window
 
-### Test Step Header
+**Test Step Header**
 * ⏵ - Play Test Case
 * ⏹ - Stop Test Case
 * ⏺ - Record Actions
 * 🖊 - Highlight Elements
 * ❌ - Clear Test Results
 
-### Test Step Settings
+**Test Step Settings**
 * ☑ - Execute All Test Steps
 * Base URL - The Base URL for All Test Steps
 * ➕ - Expand All Test Steps
@@ -36,9 +37,10 @@ When the app is first launched it will be in its "default" state. This minimalis
 
 Clicking the 🌐 (browser) button will open the Browser Window. This view will allow you to see test runs execute or aide in recording new steps. The ⏺ (record) button will add a Test Step for any action performed while recording. The 🖊 (highlight) button will highlight the currently hovered element in the browser window while active.
 
+### Browser Window
 ![WATT Extended View](https://github.com/kirbycope/watt-javafx/raw/master/release/wiki/images/watt-002.png)
 
-### Browser Controls
+**Browser Controls**
 * ← - Go back in Browser history
 * → - Go forward in Browser history
 * ↻ - Reload current page
