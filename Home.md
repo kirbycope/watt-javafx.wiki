@@ -72,6 +72,6 @@ Clicking the 🌐 (browser) button will open the Browser Window. This view will 
 A sample test case is provided, [here](https://raw.githubusercontent.com/kirbycope/watt-javafx/master/tests/test-case-001.html). Save the test case to your machine and then open (🗀) it. Press play (⏵). Optionally, you can open the browser window (🌐) and watch the test run in real time (the browser must be open first otherwise the test will continue to run in the "headless" browser).
 
 ## Test Result
-A Test Step that is highlighted in green has passed. A step in yellow was skipped. And a step in red failed. In addition to the results being displayed UI, a log is saved to your root drive in a folder called "WATT". In Windows this would likely be _C:\Watt\unixTimeStamp.txt_.
+A Test Step that is highlighted in green has passed. A step in yellow was skipped. And a step in red failed. In addition to the results being displayed in the UI, a log is saved to your root drive in a folder called "WATT". In Windows this would likely be _C:\Watt\unixTimeStamp.txt_.
 
 ![Test Results](https://raw.githubusercontent.com/kirbycope/watt-javafx/master/release/wiki/images/watt-test-results.png)
